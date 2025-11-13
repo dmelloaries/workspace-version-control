@@ -1,8 +1,8 @@
 {
-  "name": "GET Todo single",
+  "name": "GET SIngle Todo ",
   "request": {
     "type": "http",
-    "url": "https://jsonplaceholder.typicode.com/todos/1",
+    "url": "https://jsonplaceholder.typicode.com/todos/3",
     "scripts": {
       "preRequest": "",
       "postResponse": ""
